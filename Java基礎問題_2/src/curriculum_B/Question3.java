@@ -144,7 +144,7 @@ public class Question3 {
 
 	                
 	                
-		//Q12	ランダムな値を生成するためRandomクラスをインスタンス    	         
+//Q12	ランダムな値を生成するためRandomクラスをインスタンス    	         
 	    Random rand = new Random();	                	                
 	    //コンソール出力 "商品を入力してください"       
 	    System.out.println("商品を入力してください");        
